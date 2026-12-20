@@ -22,7 +22,7 @@ mkdir -p input_csv
 
 ### Запуск с готовыми весами
 
-Положите оригинальный файл из задания в `input_csv/test.csv`. Скрипт сверяет его SHA-256, поэтому сохраните исходную кодировку и окончания строк. Скачайте `avito-final-weights.tar` и `avito-final-weights.tar.sha256` из [папки с весами](https://drive.google.com/drive/folders/1HMKgFask1JjxeVopFZ11GsFYHaEKvA8K?usp=sharing) в корень репозитория. Для архива и распакованной модели оставьте около 8 ГиБ сверх места для окружения.
+Положите оригинальный файл из задания в `input_csv/test.csv`. Скрипт сверяет его SHA-256, поэтому сохраните исходную кодировку и окончания строк. Скачайте только `avito-final-weights.tar` из [папки с весами](https://drive.google.com/drive/folders/1HMKgFask1JjxeVopFZ11GsFYHaEKvA8K?usp=sharing) в корень репозитория. [Файл контрольной суммы](avito-final-weights.tar.sha256) уже входит в репозиторий. Для архива и распакованной модели оставьте около 8 ГиБ сверх места для окружения.
 
 ```bash
 sha256sum -c avito-final-weights.tar.sha256 &&

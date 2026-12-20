@@ -19,6 +19,7 @@ input_csv/
 *.log
 *.zip
 *.tar*
+!/avito-final-weights.tar.sha256
 .env
 .idea/
 .vscode/
